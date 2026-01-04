@@ -1,0 +1,16 @@
+Very messy Windows-Part.
+Not all players work w. Win and Linux rn.
+
+ft2play adapted from: https://github.com/8bitbubsy
+c-flod adapted from: https://github.com/rofl0r/c-flod
+
+Defines to use:
+    - TITLE: Window Title
+    - FIXED_RESOLUTION: if set, shows no "Fullscreen" question, but stays in set resolution.
+    - WINDOWWIDTH/WINDOWHEIGHT: windowed resolution
+    - USE_MOUSE:    #ifdef USE_MOUSE
+                    void (*intro_mouse_moved)(ivec2) = NULL;
+                    void (*intro_mouse_clicked)(bool) = NULL;
+                    #endif
+                    no check, set functionptrs properly.
+

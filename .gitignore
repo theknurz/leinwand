@@ -1,0 +1,32 @@
+# Ignore CMake build directory
+/build/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Ignore Git directory
+.git/
+
+# Ignore Vim swap, backup, and session files
+*.swp
+*.swo
+*.bak
+*.tmp
+*.~ 
+
+# Ignore OS-specific files
+.DS_Store  # macOS
+Thumbs.db  # Windows
+
+# Ignore compiled binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.lib
+*.so
+*.dll
+
+.cache
+.vscode
